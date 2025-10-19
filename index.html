@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+     <h1 id="title">Mas alla del universo observable</h1>
+      <p id="description">"Comparte con nosotros tu universo en libros"</p>
+    <form id="survey-form">
+      <label id="name-label">Tu nombre:</label>
+      <input id="name" type="text" required placeholder= />
+
+      <label id="email-label">Correo electrónico:</label>
+      <input id="email" type="email" required placeholder= />
+
+      <label id="number-label">Edad:</label>
+      <input
+        id="number"
+        type="number"
+        min="10"
+        max="120"
+        placeholder="Tu edad"
+      />
+
+      <h1>Mas alla del universo observable</h1>
+
+      <h2>📖 Libros que leíste</h2>
+      <label>Título del libro:</label>
+      <input type="text" placeholder= />
+
+      <label>Autor:</label>
+      <input type="text" placeholder= />
+
+      <label>Número de páginas:</label>
+      <input type="number" min="1" placeholder= />
+
+      <label>Formato de lectura:</label><br />
+      <input type="radio" name="formato" value="físico" /> Físico
+      <input type="radio" name="formato" value="digital" /> Digital
+      <input type="radio" name="formato" value="audiolibro" /> Audiolibro
+
+      <label>Género literario:</label><br />
+      <input type="checkbox" value="aventura" /> Aventura
+      <input type="checkbox" value="fantasía" /> Fantasía
+      <input type="checkbox" value="terror" /> Terror
+      <input type="checkbox" value="romance" /> Romance
+      <input type="checkbox" value="ciencia ficción" /> Ciencia ficción
+
+      <label>¿Qué tan bueno fue?</label>
+      <select id="dropdown">
+        <option value="">Selecciona</option>
+        <option value="excelente">Excelente</option>
+        <option value="bueno">Bueno</option>
+        <option value="regular">Regular</option>
+        <option value="malo">Malo</option>
+      </select>
+
+      <label>¿Qué tanto te reíste?</label>
+      <input type="range" min="0" max="10" />
+
+      <label>¿Qué tanto lloraste?</label>
+      <input type="range" min="0" max="10" />
+
+      <label>Personajes favoritos:</label>
+      <textarea placeholder=></textarea>
+
+      <label>Momentos favoritos:</label>
+      <textarea placeholder=></textarea>
+
+      <h2>📚 Libros que quieres leer</h2>
+      <label>Título:</label>
+      <input type="text" placeholder= />
+
+      <label>Motivo por el que quieres leerlo:</label>
+      <textarea placeholder=></textarea>
+
+      <label>Recomienda un libro que todos deberían leer:</label>
+      <input type="text" placeholder= />
+
+      <label>Si pudieras vivir dentro de un libro, ¿cuál sería?</label>
+      <input type="text" placeholder= />
+
+      <label>Tu cita favorita:</label>
+      <textarea placeholder=></textarea>
+
+      <button id="submit" type="submit">Enviar encuesta</button>
+    </form>
+  </body>
+</html>
